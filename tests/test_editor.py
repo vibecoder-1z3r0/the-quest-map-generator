@@ -363,6 +363,8 @@ def test_the_original_art_permission_is_recorded_and_says_what_is_still_missing(
     text = " ".join((ROOT / "docs/ART_PERMISSION.md").read_text(encoding="utf-8").split())
     assert "as long as the tool remains free" in text
     assert "not yet in writing" in text  # an honest status until a written source is attached
+    # the quest book's photocopy permission is recorded with its limit: it is for personal use
+    assert "photocopy" in text and "personal use" in text and "does not by itself" in text
 
 
 def test_every_catalog_piece_has_a_palette_button_and_a_rendered_sprite(page):
