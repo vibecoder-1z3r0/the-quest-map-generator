@@ -217,7 +217,7 @@ Every piece's artwork is a separate SVG in `src/icons/`. To use your own, put a 
 ## Notice
 
 This is an unofficial, free fan-made tool, a labor of love for the HeroQuest community. It is not
-affiliated with, endorsed by or sponsored by Hasbro, Inc. or any other owner of the game. HeroQuest
+affiliated with, endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest
 and all related names, characters, marks and artwork are trademarks or copyrighted works of their
 respective owners, used only for identification; no infringement is intended. All artwork in this
 tool was created with AI assistance and is not copied from official art.

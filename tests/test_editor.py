@@ -6,6 +6,7 @@ import io
 
 import reference as ref
 from conftest import (
+    ROOT,
     cell_center,
     click_cell,
     items,
@@ -340,6 +341,13 @@ def test_unsupported_browsers_get_a_message_with_minimum_versions(browser, site)
 def test_footer_carries_the_notice_and_license(page):
     text = page.locator("#footer").inner_text()
     assert "Unofficial" in text and "Hasbro" in text and "MIT License" in text
+    assert "Avalon Hill" in text  # a co-owner of HeroQuest, named next to Hasbro
+
+
+def test_readme_notice_and_agents_guide_name_the_same_owners_as_the_footer():
+    for name in ("README.md", "AGENTS.md"):
+        text = " ".join((ROOT / name).read_text(encoding="utf-8").split())
+        assert "Hasbro, Inc., Avalon Hill" in text, name
 
 
 def test_every_catalog_piece_has_a_palette_button_and_a_rendered_sprite(page):
