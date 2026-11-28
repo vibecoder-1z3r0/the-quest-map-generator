@@ -279,18 +279,27 @@ decisions behind them; `docs/FORMAT.md` 4.7 and 4.8 the bytes). The view flag is
   matches its footprint.
 - Do style samples first (Barbarian, Goblin, table) for owner approval before the full set.
   Document the style rules in `src/icons/README.md`.
-- The art is AI-generated. Do not copy or trace official artwork. Don't claim stronger rights than
-  MIT's permissions.
+- The icons in `src/icons/` are AI-generated. **Original HeroQuest artwork may be used only if the owner supplies
+  it and only under the conditions in `docs/ART_PERMISSION.md`**: the tool stays free (no sales, ads or paid
+  features), Hasbro, Inc. and Avalon Hill keep all rights and the project claims no ownership, and original
+  assets live in their own folder with their own notice, never mixed into `src/icons/`. Do not copy or trace
+  official artwork on your own, and never add original assets yourself. Don't claim stronger rights than MIT's
+  permissions for our own code and AI-assisted art. The permission is not yet in writing: say so, do not
+  present it as settled.
 
 ## Licensing and notice
 
-Repo is MIT. Footer and README carry a notice along these lines:
+Repo is MIT, for the code and the AI-assisted artwork only, not for original HeroQuest artwork. Footer and
+README carry a notice along these lines:
 
 > Unofficial, free fan-made tool, a labor of love for the HeroQuest community. Not affiliated with,
-> endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest and all related
-> names, characters, marks and artwork are trademarks or copyrighted works of their respective
-> owners, used only for identification; no infringement is intended. All artwork was created with AI
-> assistance and is not copied from official art. Released under the MIT License.
+> endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest and all
+> related names, characters, marks and artwork are trademarks or copyrighted works of their respective
+> owners, used only for identification; no infringement is intended. Where original HeroQuest artwork is
+> shown, Hasbro, Inc. and Avalon Hill retain all rights in it, no ownership of it is claimed here, and it
+> is used only because this tool is and stays free. Other artwork was created with AI assistance and is
+> not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the
+> original HeroQuest artwork.
 
 ## Open items
 
