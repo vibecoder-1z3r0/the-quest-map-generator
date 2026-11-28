@@ -339,15 +339,30 @@ def test_unsupported_browsers_get_a_message_with_minimum_versions(browser, site)
 
 
 def test_footer_carries_the_notice_and_license(page):
-    text = page.locator("#footer").inner_text()
+    text = " ".join(page.locator("#footer").inner_text().split())
     assert "Unofficial" in text and "Hasbro" in text and "MIT License" in text
     assert "Avalon Hill" in text  # a co-owner of HeroQuest, named next to Hasbro
 
 
-def test_readme_notice_and_agents_guide_name_the_same_owners_as_the_footer():
+def test_footer_disclaims_ownership_of_the_original_art_and_limits_the_license(page):
+    text = " ".join(page.locator("#footer").inner_text().split())
+    assert "original" in text and "retain all rights" in text and "no ownership" in text
+    assert "free" in text
+    assert "MIT License covers the code and the AI-assisted artwork only" in text
+
+
+def test_readme_and_agents_guide_say_the_same_about_owners_and_original_art():
     for name in ("README.md", "AGENTS.md"):
         text = " ".join((ROOT / name).read_text(encoding="utf-8").split())
         assert "Hasbro, Inc., Avalon Hill" in text, name
+        assert "retain all rights" in text and "no ownership" in text, name
+        assert "MIT License covers the code and the AI-assisted artwork only" in text, name
+
+
+def test_the_original_art_permission_is_recorded_and_says_what_is_still_missing():
+    text = " ".join((ROOT / "docs/ART_PERMISSION.md").read_text(encoding="utf-8").split())
+    assert "as long as the tool remains free" in text
+    assert "not yet in writing" in text  # an honest status until a written source is attached
 
 
 def test_every_catalog_piece_has_a_palette_button_and_a_rendered_sprite(page):
