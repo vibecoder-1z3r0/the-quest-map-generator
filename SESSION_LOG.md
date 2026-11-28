@@ -268,17 +268,18 @@ Source: `/root/.claude/projects/-home-user-the-quest-map-generator/2be6d510-95bb
 | 257 | I think we should make those logical sections like we did on the right… | 16:11:47 | 5m 56s | 3h 8m ⏳ | 66 | 34,170 | 81,043 | 17,807,572 |
 | 258 | We need to update the disclaimers to include Avalon Hill as another pa… | 19:26:21 | 2m 17s | 2s | 22 | 6,473 | 1,125,546 | 5,706,372 |
 | 259 | Also I'm told we can use the original art assets as long as this remai… | 19:28:40 | 15s | 58s | 4 | 3,422 | 2,004 | 1,246,482 |
-| 260 | Yes make these changes now. | 19:29:52 | 2m 25s | — | 26 | 13,073 | 15,813 | 6,906,318 |
+| 260 | Yes make these changes now. | 19:29:52 | 2m 33s | 4m 4s | 28 | 13,615 | 16,703 | 7,538,710 |
+| 261 | The original quest book provides permission to photocopy the blank map… | 19:36:29 | 1m 50s | — | 14 | 3,487 | 2,579 | 3,172,133 |
 
-**Total turns:** 260  
-**Total agent time spent (excl. flagged):** 5h 13m  
-**Total human think time (excl. outliers):** 5h 17m  
-**Average human think time (excl. outliers):** 1m 29s  
+**Total turns:** 261  
+**Total agent time spent (excl. flagged):** 5h 15m  
+**Total human think time (excl. outliers):** 5h 21m  
+**Average human think time (excl. outliers):** 1m 30s  
 **Think-time outliers (> 15 min):** 45  
-**Total input tokens:** 6,211  
-**Total output tokens:** 2,954,491  
-**Total cache-write tokens:** 28,010,731  
-**Total cache-read tokens:** 1,113,903,474  
+**Total input tokens:** 6,227  
+**Total output tokens:** 2,958,520  
+**Total cache-write tokens:** 28,014,200  
+**Total cache-read tokens:** 1,117,707,999  
 **Cache hit ratio (cache-read ÷ all prompt-side tokens):** 98%
 
 ⚠ Turn(s) 179, 183, 193 had an 'agent time spent' over 30 min (total 1h 59m), which is implausible as real agent work — likely a transcript entry logged near session-resume time rather than when it actually ran. Excluded from the agent-time total above.

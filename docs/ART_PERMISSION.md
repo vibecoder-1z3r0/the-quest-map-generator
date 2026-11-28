@@ -7,6 +7,15 @@ in this tool **as long as the tool remains free** and ownership of the original 
 Hasbro, Inc. and Avalon Hill. That is the whole of what is known. This file records it so the condition
 is not forgotten; it is not a license.
 
+## A second source: the quest book
+
+The owner also reports that the original quest book allows photocopying the blank map and similar
+pages for personal use. Record the exact wording here (book, edition, page and the sentence) once it
+is looked up. As reported, this is a permission for individuals to copy pages for their own play. It does
+not by itself cover putting the board or other art on a public website or in a public repository, where
+many people receive it, so treat it as supporting evidence and not as the permission for this tool. The
+board in this tool today is our own drawing traced from a photo of the board, not the official art.
+
 ## What is still missing
 
 - Who said it, when, and in what form. Attach a written confirmation (an email, a policy page or a
