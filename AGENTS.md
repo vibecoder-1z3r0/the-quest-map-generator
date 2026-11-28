@@ -322,6 +322,10 @@ README carry a notice along these lines:
 - **Palette filtering by name and set.** A search box plus checkboxes per set (from `src/sets.json`)
   to filter the piece palette. Deliberately not built yet because it would add noise while there is
   only one set; the per-piece `set` data is already in place for it.
+- **Icon packs (a different art style besides the light/dark theme).** The design is written down in
+  `docs/FUTURE_ICON_PACK_THEMES.md`: packs under `src/icons/<pack>/`, sprite ids `icon-<pack>-<slug>`, the
+  pack id in flags bits 5-7, chibi as the default and fallback, and a generated "tokens" pack first. Not built;
+  the open decisions are listed there.
 - **Object export / import (JSON) for durable backups.** A file the owner downloads and can load
   back, readable and independent of the compact binary link, so a breaking link-format change
   never strands a quest. Tabled for now: the owner is the only holder of real links and is fine
