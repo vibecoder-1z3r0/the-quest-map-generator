@@ -287,7 +287,7 @@ decisions behind them; `docs/FORMAT.md` 4.7 and 4.8 the bytes). The view flag is
 Repo is MIT. Footer and README carry a notice along these lines:
 
 > Unofficial, free fan-made tool, a labor of love for the HeroQuest community. Not affiliated with,
-> endorsed by or sponsored by Hasbro, Inc. or any other owner of the game. HeroQuest and all related
+> endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest and all related
 > names, characters, marks and artwork are trademarks or copyrighted works of their respective
 > owners, used only for identification; no infringement is intended. All artwork was created with AI
 > assistance and is not copied from official art. Released under the MIT License.
