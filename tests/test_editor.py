@@ -970,6 +970,22 @@ def test_the_cards_below_do_not_move_while_the_mouse_moves_over_the_map(page, si
         assert below.bounding_box()["y"] == y
 
 
+def test_the_pieces_list_shows_two_pieces_and_scrolls_for_a_third(page, site):
+    page.set_viewport_size({"width": 1400, "height": 1000})
+    crowded_map(page, site, pieces=("goblin", "orc", "skeleton"))
+    hover(page, 5, 5)  # three pieces
+    here = page.locator("#inspector .here")
+    box = here.evaluate(
+        """e => { const top = e.getBoundingClientRect().top;
+        const lis = [...e.querySelectorAll('.stack li')].map((l) => l.getBoundingClientRect());
+        return { height: e.clientHeight, second: lis[1].bottom - top, third: lis[2].top - top,
+                 scrolls: e.scrollHeight > e.clientHeight }; }"""
+    )
+    assert box["second"] <= box["height"]  # two pieces fit completely
+    assert box["third"] >= box["height"] - 14  # the third is at most a sliver, not a whole piece
+    assert box["scrolls"]
+
+
 def test_the_pieces_list_scrolls_inside_the_card_and_fits_two_pieces_without_scrolling(page, site):
     page.set_viewport_size({"width": 1400, "height": 1000})
     crowded_map(page, site)
