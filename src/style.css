@@ -222,11 +222,11 @@ body.hero #copy-hero { display: none; }
   .tgrid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
 }
 
-/* Wide screens: the What's here card keeps one size (room for the facts, and a pieces list that shows two
-   pieces and a peek of a third, then scrolls), so it does not dance as the mouse moves over the map. */
+/* Wide screens: the What's here card keeps one size (room for the facts, and a pieces list that shows exactly
+   two pieces, then scrolls), so it does not dance as the mouse moves over the map. */
 @media (min-width: 1001px) {
   #inspector .facts { min-height: calc(3 * 1.45em); }
-  #inspector .here { height: 17.5rem; overflow-y: auto; padding-right: 2px; }
+  #inspector .here { height: 13.25rem; overflow-y: auto; padding-right: 2px; }
 }
 
 /* Single column: the map, its legend and the What's here panel first, then the palette, then the
