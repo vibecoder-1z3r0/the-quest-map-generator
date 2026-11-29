@@ -216,19 +216,16 @@ Every piece's artwork is a separate SVG in `src/icons/`. To use your own, put a 
 
 ## Notice
 
-This is an unofficial, free fan-made tool, a labor of love for the HeroQuest community. It is not
-affiliated with, endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game.
-HeroQuest and all related names, characters, marks and artwork are trademarks or copyrighted works of
-their respective owners, used only for identification; no infringement is intended.
-
-Where original HeroQuest artwork is used, Hasbro, Inc. and Avalon Hill retain all rights in it, no
-ownership of it is claimed here, and it is used only because this tool is and stays free: nothing in
-this project may be sold or monetized (no ads, paid features or sales). The permission to use the
-original art was relayed to the owner and is not yet in writing; see
-[docs/ART_PERMISSION.md](docs/ART_PERMISSION.md). Other artwork in this tool was created with AI
-assistance and is not copied from official art.
+Unofficial, free fan-made tool, a labor of love for the HeroQuest community. Not affiliated with,
+endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest and all
+related names, characters, marks and artwork are trademarks or copyrighted works of their respective
+owners, used only for identification; no infringement is intended. Where original HeroQuest artwork is
+shown, Hasbro, Inc. and Avalon Hill retain all rights in it, no ownership of it is claimed here, and it
+is used only because this tool is and stays free. Other artwork was created with AI assistance and is
+not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the
+original HeroQuest artwork.
 
 ## License
 
 [MIT](./LICENSE). The MIT License covers the code and the AI-assisted artwork only, not the original
-HeroQuest artwork, which stays with its owners.
+HeroQuest artwork.
