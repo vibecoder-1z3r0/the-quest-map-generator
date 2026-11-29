@@ -359,6 +359,14 @@ def test_readme_and_agents_guide_say_the_same_about_owners_and_original_art():
         assert "MIT License covers the code and the AI-assisted artwork only" in text, name
 
 
+def test_the_readme_notice_is_word_for_word_the_footer_notice():
+    html = " ".join((ROOT / "src/index.html").read_text(encoding="utf-8").split())
+    footer = html.split('<footer id="footer"> <p>')[1].split(" Build @VERSION@")[0]
+    readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
+    assert footer in readme
+    assert footer.startswith("Unofficial, free fan-made tool") and "Avalon Hill" in footer
+
+
 def test_the_original_art_permission_is_recorded_and_says_what_is_still_missing():
     text = " ".join((ROOT / "docs/ART_PERMISSION.md").read_text(encoding="utf-8").split())
     assert "as long as the tool remains free" in text
