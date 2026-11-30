@@ -349,7 +349,10 @@ def test_footer_disclaims_ownership_of_the_original_art_and_limits_the_license(p
     text = " ".join(page.locator("#footer").inner_text().split())
     assert "original" in text and "retain all rights" in text and "no ownership" in text
     assert "free" in text
-    assert "MIT License covers the code and the AI-assisted artwork only" in text
+    assert (
+        "MIT License covers the code and, to the extent any copyright exists in it, the AI-assisted artwork"
+        in text
+    )
 
 
 def test_the_notice_says_the_tool_is_for_new_quests_not_for_copying_existing_ones(page):
@@ -365,12 +368,26 @@ def test_the_notice_says_the_tool_is_for_new_quests_not_for_copying_existing_one
         assert sentence in " ".join(text.split()), name
 
 
+def test_the_notice_claims_no_rights_in_any_art_style(page):
+    sentence = "No rights are claimed in any art style itself."
+    assert sentence in " ".join(page.locator("#footer").inner_text().split())
+    for name in ("README.md", "AGENTS.md"):
+        text = (ROOT / name).read_text(encoding="utf-8").replace("\n> ", "\n")
+        assert sentence in " ".join(text.split()), name
+
+
 def test_readme_and_agents_guide_say_the_same_about_owners_and_original_art():
     for name in ("README.md", "AGENTS.md"):
-        text = " ".join((ROOT / name).read_text(encoding="utf-8").split())
+        raw = (
+            (ROOT / name).read_text(encoding="utf-8").replace("\n> ", "\n")
+        )  # the guide quotes the notice
+        text = " ".join(raw.split())
         assert "Hasbro, Inc., Avalon Hill" in text, name
         assert "retain all rights" in text and "no ownership" in text, name
-        assert "MIT License covers the code and the AI-assisted artwork only" in text, name
+        assert (
+            "MIT License covers the code and, to the extent any copyright exists in it, the AI-assisted artwork"
+            in text
+        ), name
 
 
 def test_the_readme_notice_is_word_for_word_the_footer_notice():

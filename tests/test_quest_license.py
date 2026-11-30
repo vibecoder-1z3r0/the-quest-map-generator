@@ -50,8 +50,9 @@ def test_the_quest_license_says_your_own_quests_stay_yours_and_points_back_at_th
 def test_the_quest_table_and_the_license_section_point_at_the_quest_license():
     assert "Quest license" in text("README.md").split("## Quest license")[0].split("## Notice")[0]
     assert "not the example quests" in readme_section("License")
-    assert "MIT License covers the code and the AI-assisted artwork only" in readme_section(
-        "License"
+    assert (
+        "MIT License covers the code and, to the extent any copyright exists in it, the AI-assisted artwork"
+        in readme_section("License")
     )
 
 

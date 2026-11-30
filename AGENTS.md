@@ -291,7 +291,7 @@ decisions behind them; `docs/FORMAT.md` 4.7 and 4.8 the bytes). The view flag is
 
 ## Licensing and notice
 
-Repo is MIT, for the code and the AI-assisted artwork only, not for original HeroQuest artwork. Footer and
+Repo is MIT, for the code and, to the extent any copyright exists in it, the AI-assisted artwork, not for original HeroQuest artwork, and no rights are claimed in any art style. Footer and
 README carry a notice along these lines:
 
 > Unofficial, free fan-made tool, a labor of love for the HeroQuest community. Not affiliated with,
@@ -301,8 +301,9 @@ README carry a notice along these lines:
 > new quests, not to replicate existing official quest book quests or other copyrighted quests. Where original HeroQuest artwork is
 > shown, Hasbro, Inc. and Avalon Hill retain all rights in it, no ownership of it is claimed here, and it
 > is used only because this tool is and stays free. Other artwork was created with AI assistance and is
-> not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the
-> original HeroQuest artwork.
+> not copied from official art. The MIT License covers the code and, to the extent any copyright exists in
+> it, the AI-assisted artwork, not the original HeroQuest artwork. No rights are claimed in any art style
+> itself.
 
 **Quests.** All quests authored by Andrew Potozniak for this project, with their quest text and map layouts (the
 README table, `docs/showcase/quest-1.txt` and any added later), are © 2026 Andrew Potozniak and are **not under
