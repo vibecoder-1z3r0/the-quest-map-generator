@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import io
+import re
 
 import reference as ref
 from conftest import (
@@ -361,7 +362,7 @@ def test_readme_and_agents_guide_say_the_same_about_owners_and_original_art():
 
 def test_the_readme_notice_is_word_for_word_the_footer_notice():
     html = " ".join((ROOT / "src/index.html").read_text(encoding="utf-8").split())
-    footer = html.split('<footer id="footer"> <p>')[1].split(" Build @VERSION@")[0]
+    footer = re.search(r'<footer id="footer"[^>]*> <p>(.*?) Build @VERSION@', html).group(1)
     readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
     assert footer in readme
     assert footer.startswith("Unofficial, free fan-made tool") and "Avalon Hill" in footer

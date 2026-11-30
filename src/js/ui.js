@@ -1492,6 +1492,23 @@ function syncFields() {
   refreshZoneButtons();
 }
 
+// ---------------------------------------------------------------- the notice footer
+// The footer starts pinned to the bottom of the view. Dismissing it lets it rest at the page bottom. This is
+// not stored: a reload pins it again. --pin-h keeps the palette clear of the pinned footer.
+function bindFooter() {
+  const footer = $("#footer");
+  const sync = () => {
+    const pinned = footer.classList.contains("pinned");
+    document.documentElement.style.setProperty("--pin-h", pinned ? `${footer.offsetHeight}px` : "0px");
+  };
+  $("#footer-dismiss").addEventListener("click", () => {
+    footer.classList.remove("pinned");
+    sync();
+  });
+  if (typeof ResizeObserver === "function") new ResizeObserver(sync).observe(footer);
+  sync();
+}
+
 // ---------------------------------------------------------------- zoom
 function setZoom(value) {
   app.zoom = Math.max(1, Math.min(4, value));
@@ -1556,6 +1573,7 @@ export function initUi() {
   $("#zoom-out").addEventListener("click", () => setZoom(app.zoom / 1.25));
   $("#zoom-fit").addEventListener("click", () => setZoom(1));
   $("#print-btn").addEventListener("click", () => window.print());
+  bindFooter();
   bindHeroControls();
   bindHeroCard();
   for (const [id, cls] of [["intro", "np-intro"], ["key", "np-key"], ["stats", "np-stats"], ["notes", "np-notes"], ["legend", "np-legend"], ["zones", "np-zones"], ["rooms", "np-rooms"]]) {
