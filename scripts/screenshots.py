@@ -189,6 +189,7 @@ def main() -> None:
             page.wait_for_function("window.QMG !== undefined")
             page.reload()
             page.wait_for_timeout(250)
+            page.click("#footer-dismiss")  # the pinned notice would cover the bottom of every shot
             return context, page
 
         ctx, page = open_page()
