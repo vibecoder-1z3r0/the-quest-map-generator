@@ -279,17 +279,19 @@ Source: `/root/.claude/projects/-home-user-the-quest-map-generator/2be6d510-95bb
 | 268 | MaD | 22:38:02 | 9s | 1m 38s | 6 | 280 | 623,768 | 743,374 |
 | 269 | The what's here is a little high, maybe good for 3 items in the stack,… | 22:39:49 | 2m 37s | 4h 42m ⏳ | 28 | 10,874 | 12,625 | 8,232,357 |
 | 270 | can we make the bottom footer something that shows up at the bottom of… | 03:25:14 | 7m 49s | 15h 30m ⏳ | 52 | 27,191 | 1,323,329 | 17,204,291 |
-| 271 | In the disclaimer notes at the footer and in the README, add something… | 19:03:40 | 4m 6s | — | 14 | 4,494 | 1,352,550 | 3,793,359 |
+| 271 | In the disclaimer notes at the footer and in the README, add something… | 19:03:40 | 4m 12s | 0s | 16 | 4,840 | 1,353,334 | 4,530,124 |
+| 272 | In the README or license, MIT applies to the queues I'm authoring in t… | 19:07:52 | 23s | 4m 24s | 8 | 5,300 | 830 | 1,475,098 |
+| 273 | Use my full name - Andrew Potozniak for the copyright on the quests an… | 19:12:39 | 37s | — | 18 | 8,555 | 9,220 | 5,194,683 |
 
-**Total turns:** 271  
-**Total agent time spent (excl. flagged):** 5h 37m  
-**Total human think time (excl. outliers):** 5h 27m  
+**Total turns:** 273  
+**Total agent time spent (excl. flagged):** 5h 38m  
+**Total human think time (excl. outliers):** 5h 32m  
 **Average human think time (excl. outliers):** 1m 30s  
 **Think-time outliers (> 15 min):** 51  
-**Total input tokens:** 6,407  
-**Total output tokens:** 3,028,439  
-**Total cache-write tokens:** 34,380,518  
-**Total cache-read tokens:** 1,163,975,044  
+**Total input tokens:** 6,435  
+**Total output tokens:** 3,042,640  
+**Total cache-write tokens:** 34,391,352  
+**Total cache-read tokens:** 1,171,381,590  
 **Cache hit ratio (cache-read ÷ all prompt-side tokens):** 97%
 
 ⚠ Turn(s) 179, 183, 193 had an 'agent time spent' over 30 min (total 1h 59m), which is implausible as real agent work — likely a transcript entry logged near session-resume time rather than when it actually ran. Excluded from the agent-time total above.
