@@ -304,6 +304,14 @@ README carry a notice along these lines:
 > not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the
 > original HeroQuest artwork.
 
+**Quests.** All quests authored by Andrew Potozniak for this project, with their quest text and map layouts (the
+README table, `docs/showcase/quest-1.txt` and any added later), are © 2026 Andrew Potozniak and are **not under
+the MIT License**. The README "Quest license" section and `docs/showcase/NOTICE.md` say what others may do: open,
+play and print for non-commercial use and share the links; no publishing or distribution in a book or
+collection, in print or digitally, sold or free, without his prior written permission. Never remove or weaken
+that notice, never say these quests are MIT, and keep the README License section pointing at it. Quests other
+people make with the tool are theirs; the tool claims no rights in them.
+
 ## Open items
 
 - Additional room tile styles, if wanted (only the plain "Room tile" exists).
