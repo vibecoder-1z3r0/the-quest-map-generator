@@ -219,7 +219,8 @@ Every piece's artwork is a separate SVG in `src/icons/`. To use your own, put a 
 Unofficial, free fan-made tool, a labor of love for the HeroQuest community. Not affiliated with,
 endorsed by or sponsored by Hasbro, Inc., Avalon Hill or any other owner of the game. HeroQuest and all
 related names, characters, marks and artwork are trademarks or copyrighted works of their respective
-owners, used only for identification; no infringement is intended. Where original HeroQuest artwork is
+owners, used only for identification; no infringement is intended. The intent of this tool is to create
+new quests, not to replicate existing official quest book quests or other copyrighted quests. Where original HeroQuest artwork is
 shown, Hasbro, Inc. and Avalon Hill retain all rights in it, no ownership of it is claimed here, and it
 is used only because this tool is and stays free. Other artwork was created with AI assistance and is
 not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the

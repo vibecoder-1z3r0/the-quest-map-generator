@@ -352,6 +352,19 @@ def test_footer_disclaims_ownership_of_the_original_art_and_limits_the_license(p
     assert "MIT License covers the code and the AI-assisted artwork only" in text
 
 
+def test_the_notice_says_the_tool_is_for_new_quests_not_for_copying_existing_ones(page):
+    sentence = (
+        "The intent of this tool is to create new quests, not to replicate existing official quest "
+        "book quests or other copyrighted quests."
+    )
+    assert sentence in " ".join(page.locator("#footer").inner_text().split())
+    for name in ("README.md", "AGENTS.md"):
+        text = (
+            (ROOT / name).read_text(encoding="utf-8").replace("\n> ", "\n")
+        )  # the guide quotes the notice
+        assert sentence in " ".join(text.split()), name
+
+
 def test_readme_and_agents_guide_say_the_same_about_owners_and_original_art():
     for name in ("README.md", "AGENTS.md"):
         text = " ".join((ROOT / name).read_text(encoding="utf-8").split())
