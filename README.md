@@ -226,8 +226,9 @@ owners, used only for identification; no infringement is intended. The intent of
 new quests, not to replicate existing official quest book quests or other copyrighted quests. Where original HeroQuest artwork is
 shown, Hasbro, Inc. and Avalon Hill retain all rights in it, no ownership of it is claimed here, and it
 is used only because this tool is and stays free. Other artwork was created with AI assistance and is
-not copied from official art. The MIT License covers the code and the AI-assisted artwork only, not the
-original HeroQuest artwork.
+not copied from official art. The MIT License covers the code and, to the extent any copyright exists in
+it, the AI-assisted artwork, not the original HeroQuest artwork. No rights are claimed in any art style
+itself.
 
 ## Quest license
 
@@ -245,5 +246,6 @@ Quests you make with this tool belong to you. The tool claims no rights in them.
 
 ## License
 
-[MIT](./LICENSE). The MIT License covers the code and the AI-assisted artwork only, not the original
-HeroQuest artwork and not the example quests (see [Quest license](#quest-license)).
+[MIT](./LICENSE). The MIT License covers the code and, to the extent any copyright exists in it, the
+AI-assisted artwork, not the original HeroQuest artwork and not the example quests (see
+[Quest license](#quest-license)).
