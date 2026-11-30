@@ -310,7 +310,7 @@ the MIT License**. The README "Quest license" section and `docs/showcase/NOTICE.
 play and print for non-commercial use and share the links; no publishing or distribution in a book or
 collection, in print or digitally, sold or free, without his prior written permission. Never remove or weaken
 that notice, never say these quests are MIT, and keep the README License section pointing at it. Quests other
-people make with the tool are theirs; the tool claims no rights in them.
+people make with the tool are theirs; the tool claims no rights in them. Earlier notices spoke only of the code and the artwork and said nothing about the quests; this section sets their terms.
 
 ## Open items
 

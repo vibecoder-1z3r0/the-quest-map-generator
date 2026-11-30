@@ -9,3 +9,5 @@ distribute it in a book or collection, in print or digitally, sold or free, with
 permission.
 
 It uses HeroQuest names and game elements that belong to their owners, as described in the README notice.
+
+Earlier notices spoke only of the code and the artwork and said nothing about the quests; this section sets their terms.

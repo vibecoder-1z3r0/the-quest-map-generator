@@ -66,3 +66,16 @@ def test_the_agent_guide_keeps_the_quest_notice_in_place():
     guide = text("AGENTS.md")
     assert "Andrew Potozniak" in guide and "Quest license" in guide
     assert "never remove" in guide.lower() or "do not remove" in guide.lower()
+
+
+def test_the_notices_do_not_claim_an_earlier_intent_about_the_quests_they_only_set_the_terms():
+    sentence = (
+        "Earlier notices spoke only of the code and the artwork and said nothing about the quests; "
+        "this section sets their terms."
+    )
+    assert sentence in readme_section("Quest license")
+    assert sentence in text("docs/showcase/NOTICE.md")
+    assert sentence in text("AGENTS.md")
+    for name in ("README.md", "docs/showcase/NOTICE.md", "AGENTS.md"):
+        assert "always meant" not in text(name), name  # no claim about what was meant before
+        assert "not a change" not in text(name), name

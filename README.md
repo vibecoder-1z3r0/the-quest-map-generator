@@ -238,6 +238,9 @@ and to share the links. You may not publish, reproduce or distribute them in a b
 digitally, whether sold or free, without the author's prior written permission. They use HeroQuest names and
 game elements that belong to their owners, as described in the Notice above.
 
+Earlier notices spoke only of the code and the artwork and said nothing about the quests; this section
+sets their terms.
+
 Quests you make with this tool belong to you. The tool claims no rights in them.
 
 ## License
