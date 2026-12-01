@@ -287,19 +287,22 @@ Source: `/root/.claude/projects/-home-user-the-quest-map-generator/2be6d510-95bb
 | 276 | Sure open a PR | 21:52:06 | 21s | 2m 55s | 10 | 1,923 | 1,446,643 | 2,468,752 |
 | 277 | MAD | 21:55:22 | 5s | 2m 45s | 6 | 304 | 324 | 1,569,595 |
 | 278 | Do we need to handle that? | 21:58:12 | 9s | 46s | 8 | 2,110 | 22 | 1,570,522 |
-| 279 | In any art style?  Instead of just chibi? | 21:59:07 | 4m 4s | — | 26 | 6,959 | 7,289 | 7,878,241 |
+| 279 | In any art style?  Instead of just chibi? | 21:59:07 | 4m 11s | 7m 51s | 28 | 7,333 | 8,125 | 8,669,349 |
+| 280 | PR | 22:11:08 | 11s | 31m 23s ⏳ | 6 | 951 | 12,425 | 1,596,092 |
+| 281 | MaD | 22:42:42 | 9s | 2h 36m ⏳ | 6 | 244 | 293 | 1,610,025 |
+| 282 | The start of quest 3 - https://vibecoder-1z3r0.github.io/the-quest-map… | 01:18:53 | 2m 21s | — | 18 | 6,573 | 1,500,229 | 5,779,725 |
 
-**Total turns:** 279  
-**Total agent time spent (excl. flagged):** 5h 49m  
-**Total human think time (excl. outliers):** 5h 38m  
-**Average human think time (excl. outliers):** 1m 30s  
-**Think-time outliers (> 15 min):** 53  
-**Total input tokens:** 6,553  
-**Total output tokens:** 3,068,125  
-**Total cache-write tokens:** 37,262,399  
-**Total cache-read tokens:** 1,207,901,249  
+**Total turns:** 282  
+**Total agent time spent (excl. flagged):** 5h 52m  
+**Total human think time (excl. outliers):** 5h 46m  
+**Average human think time (excl. outliers):** 1m 32s  
+**Think-time outliers (> 15 min):** 55  
+**Total input tokens:** 6,585  
+**Total output tokens:** 3,076,267  
+**Total cache-write tokens:** 38,776,182  
+**Total cache-read tokens:** 1,217,678,199  
 **Cache hit ratio (cache-read ÷ all prompt-side tokens):** 97%
 
 ⚠ Turn(s) 179, 183, 193 had an 'agent time spent' over 30 min (total 1h 59m), which is implausible as real agent work — likely a transcript entry logged near session-resume time rather than when it actually ran. Excluded from the agent-time total above.
 
-⏳ Turn(s) 8, 13, 53, 54, 62, 76, 85, 105, 124, 129, 137, 145, 147, 148, 149, 150, 158, 159, 162, 164, 177, 181, 182, 193, 199, 200, 202, 205, 209, 212, 214, 218, 221, 222, 225, 229, 233, 237, 238, 239, 243, 248, 253, 256, 257, 261, 262, 263, 267, 269, 270, 273, 275 had a 'human think time' over 15 min (total 271h 35m) — likely a break, a resumed session, or time reading a long response rather than active back-and-forth. Excluded from BOTH the total and the average above (still shown per-row).
+⏳ Turn(s) 8, 13, 53, 54, 62, 76, 85, 105, 124, 129, 137, 145, 147, 148, 149, 150, 158, 159, 162, 164, 177, 181, 182, 193, 199, 200, 202, 205, 209, 212, 214, 218, 221, 222, 225, 229, 233, 237, 238, 239, 243, 248, 253, 256, 257, 261, 262, 263, 267, 269, 270, 273, 275, 280, 281 had a 'human think time' over 15 min (total 274h 42m) — likely a break, a resumed session, or time reading a long response rather than active back-and-forth. Excluded from BOTH the total and the average above (still shown per-row).
