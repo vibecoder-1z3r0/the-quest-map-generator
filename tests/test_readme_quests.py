@@ -14,8 +14,8 @@ ROWS = re.findall(
 )
 
 
-def test_the_readme_table_lists_quests_one_two_and_three_in_order():
-    assert [int(n) for n, _, _ in ROWS] == [1, 2, 3]
+def test_the_readme_table_lists_the_quests_in_order():
+    assert [int(n) for n, _, _ in ROWS] == [1, 2, 3, 4]
 
 
 def test_every_readme_quest_link_decodes_to_the_quest_it_names():
@@ -30,3 +30,9 @@ def test_quest_three_is_the_vial_of_the_potion_of_lyroth_with_its_introduction()
     quest = ref.decode(ROWS[2][2])
     assert quest["title"] == "The Vial of the Potion of Lyroth"
     assert quest["intro"].startswith("Heroes, I have grave news")
+
+
+def test_quest_four_is_trials_of_the_oth_with_a_map_layout():
+    quest = ref.decode(ROWS[3][2])
+    assert quest["title"] == "Trials of the Oth"
+    assert quest["num"] == "4" and len(quest["items"]) > 0

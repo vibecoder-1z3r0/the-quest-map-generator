@@ -293,19 +293,22 @@ Source: `/root/.claude/projects/-home-user-the-quest-map-generator/2be6d510-95bb
 | 282 | The start of quest 3 - https://vibecoder-1z3r0.github.io/the-quest-map… | 01:18:53 | 2m 27s | 51m 32s ⏳ | 20 | 6,971 | 1,500,748 | 6,590,416 |
 | 283 | https://vibecoder-1z3r0.github.io/the-quest-map-generator/#Ae1VTY_bNhA… | 02:12:52 | 2m 6s | 31m 54s ⏳ | 12 | 3,284 | 4,723 | 4,067,120 |
 | 284 | https://vibecoder-1z3r0.github.io/the-quest-map-generator/#AcVUS2_bRhD… | 02:46:52 | 2m 15s | 9h 47m ⏳ | 12 | 3,356 | 5,260 | 4,089,853 |
-| 285 | Is this what you have?  https://vibecoder-1z3r0.github.io/the-quest-ma… | 12:36:20 | 29s | — | 14 | 6,029 | 1,527,684 | 2,588,940 |
+| 285 | Is this what you have?  https://vibecoder-1z3r0.github.io/the-quest-ma… | 12:36:20 | 2m 25s | 22s | 16 | 6,479 | 1,528,742 | 3,413,597 |
+| 286 | PR | 12:39:08 | 12s | 31s | 6 | 990 | 1,047 | 1,652,334 |
+| 287 | Mad | 12:39:50 | 6s | 14h 32m ⏳ | 6 | 285 | 857 | 1,654,903 |
+| 288 | Quest 4 - https://vibecoder-1z3r0.github.io/the-quest-map-generator/#A… | 03:12:50 | 22s | — | 12 | 3,587 | 773,196 | 4,211,118 |
 
-**Total turns:** 285  
-**Total agent time spent (excl. flagged):** 5h 57m  
-**Total human think time (excl. outliers):** 5h 46m  
-**Average human think time (excl. outliers):** 1m 32s  
-**Think-time outliers (> 15 min):** 58  
-**Total input tokens:** 6,625  
-**Total output tokens:** 3,089,334  
-**Total cache-write tokens:** 40,314,368  
-**Total cache-read tokens:** 1,229,234,803  
+**Total turns:** 288  
+**Total agent time spent (excl. flagged):** 5h 59m  
+**Total human think time (excl. outliers):** 5h 47m  
+**Average human think time (excl. outliers):** 1m 31s  
+**Think-time outliers (> 15 min):** 59  
+**Total input tokens:** 6,651  
+**Total output tokens:** 3,094,646  
+**Total cache-write tokens:** 41,090,526  
+**Total cache-read tokens:** 1,237,577,815  
 **Cache hit ratio (cache-read ÷ all prompt-side tokens):** 97%
 
 ⚠ Turn(s) 179, 183, 193 had an 'agent time spent' over 30 min (total 1h 59m), which is implausible as real agent work — likely a transcript entry logged near session-resume time rather than when it actually ran. Excluded from the agent-time total above.
 
-⏳ Turn(s) 8, 13, 53, 54, 62, 76, 85, 105, 124, 129, 137, 145, 147, 148, 149, 150, 158, 159, 162, 164, 177, 181, 182, 193, 199, 200, 202, 205, 209, 212, 214, 218, 221, 222, 225, 229, 233, 237, 238, 239, 243, 248, 253, 256, 257, 261, 262, 263, 267, 269, 270, 273, 275, 280, 281, 282, 283, 284 had a 'human think time' over 15 min (total 285h 53m) — likely a break, a resumed session, or time reading a long response rather than active back-and-forth. Excluded from BOTH the total and the average above (still shown per-row).
+⏳ Turn(s) 8, 13, 53, 54, 62, 76, 85, 105, 124, 129, 137, 145, 147, 148, 149, 150, 158, 159, 162, 164, 177, 181, 182, 193, 199, 200, 202, 205, 209, 212, 214, 218, 221, 222, 225, 229, 233, 237, 238, 239, 243, 248, 253, 256, 257, 261, 262, 263, 267, 269, 270, 273, 275, 280, 281, 282, 283, 284, 287 had a 'human think time' over 15 min (total 300h 26m) — likely a break, a resumed session, or time reading a long response rather than active back-and-forth. Excluded from BOTH the total and the average above (still shown per-row).
