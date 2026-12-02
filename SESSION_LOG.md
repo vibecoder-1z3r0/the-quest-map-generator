@@ -297,17 +297,18 @@ Source: `/root/.claude/projects/-home-user-the-quest-map-generator/2be6d510-95bb
 | 286 | PR | 12:39:08 | 12s | 31s | 6 | 990 | 1,047 | 1,652,334 |
 | 287 | Mad | 12:39:50 | 6s | 14h 32m ⏳ | 6 | 285 | 857 | 1,654,903 |
 | 288 | Quest 4 - https://vibecoder-1z3r0.github.io/the-quest-map-generator/#A… | 03:12:50 | 2m 7s | 36m 7s ⏳ | 14 | 3,965 | 774,006 | 5,042,674 |
-| 289 | https://vibecoder-1z3r0.github.io/the-quest-map-generator/#AaWSz4rbMBD… | 03:51:04 | 23s | — | 10 | 3,327 | 3,859 | 3,334,833 |
+| 289 | https://vibecoder-1z3r0.github.io/the-quest-map-generator/#AaWSz4rbMBD… | 03:51:04 | 2m 5s | 9m 17s | 12 | 3,701 | 5,327 | 4,170,297 |
+| 290 | https://vibecoder-1z3r0.github.io/the-quest-map-generator/#AcVUwYrbMBC… | 04:02:26 | 2m 0s | — | 12 | 3,032 | 4,515 | 4,193,557 |
 
-**Total turns:** 289  
-**Total agent time spent (excl. flagged):** 6h 1m  
-**Total human think time (excl. outliers):** 5h 47m  
-**Average human think time (excl. outliers):** 1m 31s  
+**Total turns:** 290  
+**Total agent time spent (excl. flagged):** 6h 5m  
+**Total human think time (excl. outliers):** 5h 56m  
+**Average human think time (excl. outliers):** 1m 33s  
 **Think-time outliers (> 15 min):** 60  
-**Total input tokens:** 6,663  
-**Total output tokens:** 3,098,351  
-**Total cache-write tokens:** 41,095,195  
-**Total cache-read tokens:** 1,241,744,204  
+**Total input tokens:** 6,677  
+**Total output tokens:** 3,101,757  
+**Total cache-write tokens:** 41,101,178  
+**Total cache-read tokens:** 1,246,773,225  
 **Cache hit ratio (cache-read ÷ all prompt-side tokens):** 97%
 
 ⚠ Turn(s) 179, 183, 193 had an 'agent time spent' over 30 min (total 1h 59m), which is implausible as real agent work — likely a transcript entry logged near session-resume time rather than when it actually ran. Excluded from the agent-time total above.
