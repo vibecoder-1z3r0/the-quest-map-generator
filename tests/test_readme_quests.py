@@ -36,3 +36,4 @@ def test_quest_four_is_trials_of_the_oth_with_a_map_layout():
     quest = ref.decode(ROWS[3][2])
     assert quest["title"] == "Trials of the Oth"
     assert quest["num"] == "4" and len(quest["items"]) > 0
+    assert quest["intro"].startswith("Heroes, you must be surprised")
