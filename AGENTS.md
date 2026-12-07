@@ -338,6 +338,9 @@ people make with the tool are theirs; the tool claims no rights in them. Earlier
   `docs/FUTURE_ICON_PACK_THEMES.md`: packs under `src/icons/<pack>/`, sprite ids `icon-<pack>-<slug>`, the
   pack id in flags bits 5-7, chibi as the default and fallback, and a generated "tokens" pack first. Not built;
   the open decisions are listed there.
+- **Save and open a quest as a file (and other ways to share long quests).** Links are long (quest 1 is over
+  Discord's 2,000-character limit) and Zargon's notes must stay in every link. The discussion, the measured sizes and
+  the plan (a quest file first, better text compression later) are in `docs/EXPORT_IMPORT_QUESTS.md`. Not built.
 - **Object export / import (JSON) for durable backups.** A file the owner downloads and can load
   back, readable and independent of the compact binary link, so a breaking link-format change
   never strands a quest. Tabled for now: the owner is the only holder of real links and is fine
